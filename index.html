@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=favorite" />
+    </head>
+    <body>
+        <!--comentarios-->
+
+        <!--
+        existen etiquetas de primer orden = solo se usan 1 vez
+        header = encabezado, logo barra de navegacion, botones de acceso a plataforma
+        main = desarrollo dentro de toda la informacion del sitio
+        footer = esto lleva informacion de pie de pagina, contactos, mails telefonos. medios de pago
+        aside => esta puede o no estar, llevan informacion que no esta directamente relacionada
+        a la pagina (suele poner publicidad)
+
+        etiquetas de segundo orden => las etiquetas de segundo orden se pueden
+        repetir tantas veces como ustedes necesiten.
+
+        section => secciones dentro del main, cada una de las secciones va a tener un tema diferente
+        article => cada una de las secciones va a tener articulos, cada articulo va a tener un tema diferente
+        div => es un contenedor generico, no tiene un significado semantico, se usa para agrupar elementos y aplicar estilos.
+
+        nav => no es etiqueta de primer orden, pero si le dice a google que estamos frente a
+        la barra de navegacion principal de mi sitio. 
+
+
+
+        etiquetas de contenido
+
+        heading-tags => h1, h2,h3,h4,h5,h6 etiquetas de titulos
+         h1 => solamente puede haber 1 por html
+        p => etiqueta de parrafo.
+
+        listas
+
+        listas desordenadadas y listas ordenadas
+        ul => lista desordenada
+        ol => lista ordenada
+
+
+        img etiqueta de imagen.
+
+        -->
+            <!-- ctrl + k + c  para hacer comentario-->
+             <!-- ctrl + s para guardar -->
+        <!-- <header> -->
+           <!-- <h1>sofia</h1>
+           <h2>sofia</h2>
+           <h3>sofia</h3>
+           <h4>sofia</h4>
+           <h5>sofia</h5>
+           <h6>sofia</h6> -->
+           <!-- <h1>chevrolet</h1>
+           <p>Empresa estadounidense de automóviles</p>
+            <h2>autos</h2>
+                <h3>cruze</h3>
+                    <h4>hachback</h4>
+                        <h5>ltz</h5>
+                        <h5>premiere</h5>
+                    <h4>sedan</h4>
+                <h3>onix</h3>
+            <h2>pick-up</h2> -->
+
+            <!--listas-->
+            <!-- <ul>
+                <li>sofia</li>
+                <li>javier</li>
+                <li>javo</li>
+                <li>maxi</li>
+            </ul>
+            <ol> 
+                <li>tener un mate</li>
+                <li>tener yerba</li>
+                <li>calentar agua</li>
+                <li>preparar el mate</li>
+            </ol> -->
+        <!-- </header> -->
+         <header>
+            <img src="https://img.freepik.com/fotos-premium/lindo-perro-sentado-cama-sala-estar-cerca-retrato_77190-10676.jpg" alt="perrito sentado en una cama">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#">home</a>
+                    </li>
+                    <li>
+                        <a href="./pages/contactos.html">contactos</a>
+                       
+                    </li>
+                    <li>
+                         <a href="https://educacionsecza.ar/204/" target="_blank">ir a la pagina isft</a>
+                    </li>
+                    <li>
+                        <a href="#pie">ir al pie de pagina</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <h1>esto es el index</h1>
+         </header>
+        <main>
+            <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, corporis iusto fuga perferendis molestias quidem placeat inventore nisi architecto libero culpa! Praesentium, sequi esse magni vitae tempora quidem dolorem voluptates!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, corporis iusto fuga perferendis molestias quidem placeat inventore nisi architecto libero culpa! Praesentium, sequi esse magni vitae tempora quidem dolorem voluptates!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, corporis iusto fuga perferendis molestias quidem placeat inventore nisi architecto libero culpa! Praesentium, sequi esse magni vitae tempora quidem dolorem voluptates!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, corporis iusto fuga perferendis molestias quidem placeat inventore nisi architecto libero culpa! Praesentium, sequi esse magni vitae tempora quidem dolorem voluptates!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, corporis iusto fuga perferendis molestias quidem placeat inventore nisi architecto libero culpa! Praesentium, sequi esse magni vitae tempora quidem dolorem voluptates!</p>
+             -->
+            <section>
+                <h2>nuestros servicios</h2>
+                <div style="display: flex;">
+                <article style="border: 1px solid black;">
+                     <img src="./assets/images/facebook.png" alt="esto es un icono">
+                    <h3>reality development</h3>
+                    <p>no se lo que dice adentro</p>
+                    <button>leer mas</button>
+                </article>
+                <article style="border: 1px solid black;">
+                    <img src="./assets/images/facebook.png" alt="esto es un icono">
+                    <h3>reality development</h3>
+                    <p>no se lo que dice adentro</p>
+                    <button>leer mas</button>
+                </article>
+                 <article style="border: 1px solid black;">
+                    <span class="material-symbols-outlined">
+favorite
+</span>
+                    <h3>reality development</h3>
+                    <p>no se lo que dice adentro</p>
+                    <button>leer mas</button>
+                </article>
+                </div>
+               
+               
+            </section>
+           
+        </main>
+        <footer id="pie">
+            <p>pie</p>
+        </footer>
+
+
+    </body>
+</html>
